@@ -45,24 +45,24 @@ my school results.
 it is not easy for us to make money. Do you know how hard your parents have to 
 work just to support this family? We spend so much money on your education, and
 what do we get in return? Look at you! You haven't spend any time studying, and
-get a bad score like that! What are you doing to do in the future if you keep
+get a bad score like that! What are you going to do in the future if you keep
 going like this?"  
   
-I didn't know what to say. Ihad heard these words many times before, and I knew
+I didn't know what to say. I had heard these words many times before, and I knew
 that trying to explain myself would probably only make things worse. I had 
 already spent the whole day at school, taken the test, and worried about the
-questions I could not answer.But nothing seemed to matter. My score was there,
+questions I could not answer. But nothing seemed to matter. My score was there,
 and it was not good enough.  
   
 In the end, my mother told me to go back to my room and continue doing my
 homework. I quietly left the table and returned to my desk, where the books were
-waiting for me. Dinner was over, but the evening was far frome over.  
+waiting for me. Dinner was over, but the evening was far from over.  
   
 I kept writing while the clock moved slowly towards nine. There were still a few
-uestions to finish, and I had to check some of my answers before I could finally
-close my books. By nine o'clock, everything was done, and I thought that I could
-spend a little time playing computer games. It was not a very big wish, of
-course; I simply wanted to do something that I liked after a whole day of
+questions to finish, and I had to check some of my answers before I could
+finally close my books. By nine o'clock, everything was done, and I thought that
+I could spend a little time playing computer games. It was not a very big wish,
+of course; I simply wanted to do something that I liked after a whole day of
 studying. But my mother came into my room and told me that it was time to go to
 bed. I did not argue with her, because I thought it did not matter very much. I
 could play tomorrow, after all.  
